@@ -78,9 +78,38 @@ because dynamic partition overwrite alone would keep it.
 - `dq_ruleset.txt`: Data Quality rules (DQDL)
 - `athena_queries.sql`: the two Athena queries with answers
 - `setup_glue_exam.py`: uploads the sample files to S3
-- `screenshots/`:
-  - `job_runs.png`: the 5 runs of `orders_clean_nitin` (1, 2, 3 Nov and the 2 Nov reruns)
-  - `catalog_curated_orders_overview.png`, `catalog_curated_orders_schema.png`: curated table in the Catalog
-  - `dq_results.png`: Data Quality run, 4 of 4 rules passed
-  - `athena_q1_top_customers.png`, `athena_q2_total_delivered.png`: the two Athena queries and results
-  - `athena_daily_summary.png`: rows of `curated_daily_order_summary`
+- `screenshots/`: proof images, shown below
+
+## Screenshots
+
+### Glue job runs
+
+The 5 runs of `orders_clean_nitin`: 1, 2, 3 Nov and the 2 Nov reruns.
+
+![Glue job runs](screenshots/job_runs.png)
+
+### Curated table in the Data Catalog
+
+![curated_orders overview](screenshots/catalog_curated_orders_overview.png)
+
+![curated_orders schema and partitions](screenshots/catalog_curated_orders_schema.png)
+
+### Data Quality
+
+4 of 4 rules passed, score 100%.
+
+![Data Quality results](screenshots/dq_results.png)
+
+### Athena
+
+Query 1: top 3 customers by delivered amount.
+
+![Athena query 1](screenshots/athena_q1_top_customers.png)
+
+Query 2: total delivered amount for 1 to 3 Nov 2026.
+
+![Athena query 2](screenshots/athena_q2_total_delivered.png)
+
+Daily summary table.
+
+![Athena daily summary](screenshots/athena_daily_summary.png)
