@@ -1,0 +1,6 @@
+Rules = [
+    IsComplete "order_id",
+    IsUnique "order_id",
+    ColumnValues "amount" > 0,
+    ColumnValues "status" in ["DELIVERED", "PENDING", "CANCELLED"]
+]

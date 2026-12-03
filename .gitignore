@@ -1,0 +1,27 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Personal notes and AI assistant files (README.md is NOT ignored)
+CLAUDE.md
+.claude/
+NOTES.md
+notes*.md
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials
+.aws/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Logs and temp files
+*.log
+*.tmp
